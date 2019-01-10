@@ -1,1 +1,1 @@
-[转载](https://www.cnblogs.com/qcloud1001/p/10033364.html)
+Mysql中的[COLLATE](https://www.cnblogs.com/qcloud1001/p/10033364.html)
